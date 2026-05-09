@@ -1,0 +1,27 @@
+/.RDataTmp
+/.Rhistory
+/CellChat
+/cellchat_merged.qs
+/CellChat_pub
+/EnrichGO.filter20260407.xlsx
+/EnrichKEGG20260407.xlsx
+/estimationNumCluster__functional_dataset_1-2.pdf
+/GSE222456_20260201.R
+/GSE222456_RAW.tar
+/KEGG_category_dot.pdf
+/KEGG_category_dot.tiff
+/obj_raw.qs
+/old
+/ORA_GO0407.pdf
+/ORA_GO0407.png
+/QC_violin_basic.png
+/QC_violin_rm_doublets.png
+/raw
+/results
+/scTenifoldKnk_Piezo1_Severe Asthma
+/seurat_obj_cleaned.qs
+/seu_singlet.qs
+/vlnplot
+/~$单细胞分析.pptx
+/单细胞分析.pptx
+/虚拟敲除scTenifoldKnk.R
